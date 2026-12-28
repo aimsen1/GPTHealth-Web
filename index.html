@@ -1,120 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#153e38" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
-    <meta name="referrer" content="no-referrer">
-    <meta name="robots" content="noindex,nofollow">
-    <title>家庭健康台</title>
-    <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./style.css" />
-    <script defer src="./app.js"></script>
-  </head>
-  <body class="locked">
-    <section id="gate">
-      <form id="unlock" class="card grid">
-        <div class="hero"><b>家庭健康台　/　网页版</b><h1 id="gateTitle">本机档案</h1></div>
-        <p>记录加密保存在当前浏览器。清除网站数据、使用无痕窗口或忘记密码可能导致记录丢失。请定期导出备份。</p>
-        <label>本机档案密码<input required type="password" id="pass" minlength="12" maxlength="256" placeholder="至少 12 个字符，勿使用 GitHub 密码"></label>
-        <label id="confirmField">再次输入<input type="password" id="pass2" autocomplete="new-password" maxlength="256"></label>
-        <div id="problem" role="alert"></div>
-        <button id="enter" type="submit" class="primary">进入</button>
-        <small>已有电脑端记录？进入后在「备份与恢复」选择 .gph 文件。不同设备不会自动同步。</small>
-      </form>
-    </section>
-    <aside>
-      <div class="brand">
-        <svg viewBox="0 0 40 40" width="38">
-          <rect width="40" height="40" rx="13" fill="#c0efbd" />
-          <path d="M20 31C-7 12 13 3 20 14C27 3 47 12 20 31" fill="#153e38" />
-          <path
-            d="M7 20H16L19 15L22 24L25 20H33"
-            stroke="#c0efbd"
-            stroke-width="2"
-            fill="none"
-          /></svg
-        >家庭健康台
-      </div>
-      <div id="choose"></div>
-      <nav id="nav" aria-label="主要功能"></nav>
-      <div class="bottom">
-        <button data-a="family" id="manage">家庭成员</button
-        ><button data-a="files" id="files">备份与恢复</button
-        ><small>本浏览器加密保存</small>
-      </div>
-    </aside>
-    <main>
-      <header>
-        <div>
-          <small id="today"></small>
-          <h1 id="heading">健康概览</h1>
-        </div>
-        <div class="actions"><button id="lock" type="button">锁定</button>
-          <button
-            data-a="refresh"
-            title="重新加载"
-            aria-label="刷新"
-            id="refresh"
-          ></button
-          ><button class="primary" data-a="new">＋ 写日记</button>
-        </div>
-      </header>
-      <div id="view">正在读取本机记录…</div>
-    </main>
-    <dialog id="modal"><form id="edit"></form></dialog>
-    <div id="notice" role="status"></div>
-    <template id="scene">
-      <svg
-        viewBox="0 0 570 210"
-        aria-hidden="true"
-        preserveAspectRatio="xMaxYMax slice"
-      >
-        <circle cx="367" cy="83" r="51" fill="#ffcf80" />
-        <path
-          fill="#fffdf1"
-          d="M170 50q9-16 26-11q17-30 41 1q19-4 26 10M430 39q9-12 18-7q16-20 33 0q13-2 19 7"
-        />
-        <path
-          fill="#add8c4"
-          d="M0 151Q68 89 171 117L249 83Q272 72 297 85L380 116L505 64Q528 54 570 66V210H0"
-        />
-        <path fill="#7bbba5" d="M0 119Q115 78 260 135Q375 168 570 81V210H0" />
-        <path fill="#f4e7b1" d="M0 165Q149 126 301 150Q407 165 570 131V210H0" />
-        <path fill="#4f9d81" d="M0 168Q114 112 295 159T570 125V210H0" />
-        <path fill="#fef1c8" d="M335 164V125L366 98L399 125V170Z" />
-        <path fill="#efcb91" d="M399 125H461V166H399Z" />
-        <path
-          fill="#c6603c"
-          d="M324 129L365 91H433L470 129H394L365 102L334 129Z"
-        />
-        <path
-          fill="#27594d"
-          d="M352 165V139H368V165M412 140H426V152H412M436 140H450V152H436M361 117H371V127H361"
-        />
-        <path fill="#367c65" d="M75 210Q202 160 349 161T570 115V210" />
-        <path
-          fill="#ffe7ab"
-          d="M354 161Q308 173 353 181T286 210H347Q410 188 366 178T365 161"
-        />
-        <g fill="#205a4d">
-          <path
-            d="M486 54L464 94H475L454 124H466L445 154H526L506 124H518L497 94H508Z"
-          />
-          <path
-            d="M535 9L503 72H518L488 120H502L476 168H594L565 120H579L549 72H565Z"
-          />
-          <path d="M270 98L252 132H260L242 160H296L278 132H287Z" />
-          <path d="M372 210Q470 155 570 160V210" />
-        </g>
-        <path
-          d="M288 53Q297 49 304 58Q307 47 317 46M323 29Q329 28 334 34Q337 26 344 26"
-          fill="none"
-          stroke="#376b5c"
-          stroke-width="2"
-          stroke-linecap="round"
-        /></svg
-    ></template>
-  </body>
-</html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>家庭健康台 · 登录入口</title>
+<link rel="stylesheet" href="./style.css?v=3"><script defer src="./app.js?v=3"></script></head>
+<body><main>
+<div class="mark">家庭健康台</div>
+<h1>个人登录入口</h1>
+<p id="message">正在前往仅限所有者访问的登录页…</p>
+<section hidden id="transfer">
+<p>请在这台设备上下载旧档案的加密副本。登录新站后，在「备份与恢复」选择下载的 .gpl 文件，输入旧站档案密码。恢复会覆盖新站当前浏览器的档案，请先备份。</p>
+<button id="download">下载旧档案密文</button>
+</section>
+<a href="https://family-journal-ms.sweetferret32.chatgpt.site/">前往私有登录页</a>
+<small>请勿在本入口页输入任何密码。</small></main></body></html>
